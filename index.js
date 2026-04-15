@@ -1,4 +1,5 @@
 const fs = require('node:fs');
+const http = require('node:http');
 const path = require('node:path');
 const { Client, Collection, GatewayIntentBits } = require('discord.js');
 require('dotenv').config();
@@ -42,3 +43,9 @@ for (const file of eventFiles) {
 }
 
 client.login(process.env.DISCORD_TOKEN);
+
+const PORT = process.env.PORT || 10000;
+http.createServer((_req, res) => {
+	res.writeHead(200);
+	res.end('OK');
+}).listen(PORT);
