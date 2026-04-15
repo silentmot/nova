@@ -1,0 +1,19 @@
+{
+	"name": "nova",
+	"main": "index.js",
+	"private": true,
+	"devDependencies": {
+		"@biomejs/biome": "2.4.12",
+		"@types/bun": "latest",
+		"eslint": "^10.2.0",
+		"wrangler": "^4.83.0"
+	},
+	"peerDependencies": {
+		"typescript": "^5"
+	},
+	"dependencies": {
+		"@eslint/js": "^10.0.1",
+		"discord.js": "^14.26.3",
+		"dotenv": "^17.4.2"
+	}
+}
